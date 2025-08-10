@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Commercial & Creative Director</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #e2e8f0;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 0.5rem;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        .grid-item {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .grid-item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+        }
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #f87171; /* A highlight color */
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 1)), url('https://placehold.co/1920x1080/1a1a1a/e2e8f0?text=Your+Showreel+Still') center center/cover no-repeat;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-black bg-opacity-50 backdrop-blur-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tight">YOUR NAME</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#work" class="nav-link text-sm font-medium uppercase tracking-wider">Work</a>
+                <a href="#about" class="nav-link text-sm font-medium uppercase tracking-wider">About</a>
+                <a href="#contact" class="nav-link text-sm font-medium uppercase tracking-wider">Contact</a>
+            </nav>
+            <div class="md:hidden">
+                <!-- Mobile menu button can be added here if needed -->
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center justify-center text-center pt-20">
+        <div class="max-w-3xl mx-auto px-6">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter leading-tight mb-4">Crafting Visual Narratives that Captivate and Convert.</h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto">
+                A commercial and creative director specializing in compelling brand stories, music videos, and short films.
+            </p>
+        </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section id="featured-work" class="py-20 sm:py-32 bg-[#111111]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold tracking-tight text-center mb-4">Featured Project</h2>
+            <p class="text-center text-slate-400 mb-12 max-w-2xl mx-auto">A look at the latest work that defines my creative approach and execution.</p>
+            
+            <div class="video-container bg-black shadow-2xl">
+                <!-- Replace with your YouTube or Vimeo embed link -->
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="mt-8 text-center">
+                <h3 class="text-2xl font-semibold">Project Title | Brand Name</h3>
+                <p class="text-slate-400 mt-2">A short, impactful description of the project, its goals, and your role.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid Section -->
+    <section id="work" class="py-20 sm:py-32">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold tracking-tight text-center mb-12">Selected Works</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                
+                <!-- Portfolio Item 1 -->
+                <div class="grid-item bg-[#1a1a1a] rounded-lg overflow-hidden group">
+                    <a href="#">
+                        <img src="https://placehold.co/800x450/2d2d2d/e2e8f0?text=Project+Thumbnail+1" alt="Project 1 Thumbnail" class="w-full h-auto object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold">Project Title 1</h3>
+                            <p class="text-sm text-slate-400 mt-1">Brand Name / Music Artist</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="grid-item bg-[#1a1a1a] rounded-lg overflow-hidden group">
+                     <a href="#">
+                        <img src="https://placehold.co/800x450/3d3d3d/e2e8f0?text=Project+Thumbnail+2" alt="Project 2 Thumbnail" class="w-full h-auto object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold">Project Title 2</h3>
+                            <p class="text-sm text-slate-400 mt-1">Brand Name / Music Artist</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="grid-item bg-[#1a1a1a] rounded-lg overflow-hidden group">
+                     <a href="#">
+                        <img src="https://placehold.co/800x450/2a2a2a/e2e8f0?text=Project+Thumbnail+3" alt="Project 3 Thumbnail" class="w-full h-auto object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold">Project Title 3</h3>
+                            <p class="text-sm text-slate-400 mt-1">Brand Name / Music Artist</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="grid-item bg-[#1a1a1a] rounded-lg overflow-hidden group">
+                     <a href="#">
+                        <img src="https://placehold.co/800x450/3a3a3a/e2e8f0?text=Project+Thumbnail+4" alt="Project 4 Thumbnail" class="w-full h-auto object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold">Project Title 4</h3>
+                            <p class="text-sm text-slate-400 mt-1">Brand Name / Music Artist</p>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Add more portfolio items here -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 sm:py-32 bg-[#111111]">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold tracking-tight mb-4">About Me</h2>
+                <img src="https://placehold.co/200x200/4a4a4a/e2e8f0?text=Your+Headshot" alt="Headshot of Your Name" class="w-32 h-32 rounded-full mx-auto mb-8 ring-4 ring-gray-700">
+                <p class="text-lg text-slate-300 mb-6 leading-relaxed">
+                    I am a director and creative with a passion for building worlds through film. With over [X] years of experience, I've collaborated with a diverse range of brands and artists to bring their visions to life. My work is driven by a commitment to aesthetic detail, emotional resonance, and strategic impact.
+                </p>
+                <p class="text-lg text-slate-300 leading-relaxed">
+                    From high-energy commercials to evocative music videos, my goal is always the same: to create something memorable. Let's create something great together.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 sm:py-32">
+        <div class="container mx-auto px-6 text-center max-w-3xl">
+            <h2 class="text-3xl font-bold tracking-tight mb-4">Let's Collaborate</h2>
+            <p class="text-lg text-slate-400 mb-8">Have a project in mind? I'm available for freelance and contract opportunities.</p>
+            <a href="mailto:your.email@example.com" class="inline-block bg-red-600 text-white font-bold text-lg px-8 py-4 rounded-lg hover:bg-red-700 transition-colors">
+                Get in Touch
+            </a>
+            <div class="mt-12 text-slate-400">
+                <p>or reach out via email:</p>
+                <p class="text-white text-xl mt-2">your.email@example.com</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-black">
+        <div class="container mx-auto px-6 text-center text-slate-500">
+            <p>&copy; 2024 Your Name. All Rights Reserved.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="hover:text-white transition-colors">Vimeo</a>
+                <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
